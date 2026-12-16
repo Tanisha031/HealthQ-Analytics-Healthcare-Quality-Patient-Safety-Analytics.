@@ -1,0 +1,119 @@
+# OPD Internal Audit & Corrective Action (CAPA) Project
+
+## Project Overview
+
+This project simulates an internal quality audit of a hospital's Outpatient Department (OPD) to evaluate compliance with essential patient registration, identification, clinical documentation, patient education, follow-up and privacy requirements.
+
+Using a fictional dataset of 30 OPD patient records for November 2026, the project applies healthcare quality auditing principles to assess process compliance, identify documentation gaps, calculate performance indicators and develop corrective and preventive action plans (CAPA).
+
+The project demonstrates how healthcare data analysis can support quality improvement, operational monitoring and patient safety initiatives in a hospital environment.
+
+## Project Objectives
+
+- Evaluate OPD process compliance through an internal audit checklist.
+- Identify gaps in patient records and clinical documentation.
+- Calculate compliance and non-compliance percentages.
+- Summarize audit results using Excel formulas.
+- Identify priority areas requiring quality improvement.
+- Develop an Audit Findings and Corrective Action Tracker.
+- Establish follow-up and effectiveness monitoring measures.
+
+## Project Scope
+
+| Project Detail | Description |
+| -------------- | ----------------------------------- |
+| Industry       | Healthcare                          |
+| Department     | Outpatient Department (OPD)         |
+| Project Type   | Internal Quality Audit              |
+| Audit Period   | 01–30 November 2026                 |
+| Sample Size    | 30 fictional patient records        |
+| Primary Tool   | Microsoft Excel                     |
+| Focus Area     | Healthcare Quality & Patient Safety |
+
+## Project Methodology
+
+### 1. OPD Audit Checklist
+
+Developed a structured audit checklist to evaluate patient registration, identification, waiting time, vital signs, medical history, allergy status, clinical assessment, diagnosis, treatment plans, medication documentation, patient education, follow-up instructions, privacy and documentation completeness.
+
+### 2. Audit Summary & Compliance Analysis
+
+Used Excel COUNTIF and IFERROR formulas to calculate compliant, non-compliant and non-applicable observations and determine compliance percentages.
+
+**Compliance Formula:**
+
+Compliance (%) = (Compliant Observations / Applicable Observations) × 100
+
+N/A observations were excluded from the compliance denominator.
+
+### 3. Audit Findings & Gap Identification
+
+Analyzed audit results to identify areas with low compliance and prioritize improvement opportunities.
+
+### 4. Corrective and Preventive Action (CAPA)
+
+Developed an Audit Findings and Corrective Action Tracker covering:
+
+- Identified audit gaps and supporting evidence.
+- Proposed root causes requiring investigation.
+- Corrective and preventive actions.
+- Responsible departments and personnel.
+- Target completion dates and implementation status.
+- Effectiveness reviews and closure monitoring.
+
+## Key Audit Findings
+
+| Audit Indicator                 | Compliance |
+| ------------------------------- | ---------- |
+| Documentation Completeness      | 40.00%     |
+| Patient Education Documentation | 66.67%     |
+| Follow-up Instructions          | 73.33%     |
+| Clinical Assessment             | 76.67%     |
+| Patient Privacy                 | 76.67%     |
+| Medication Documentation        | 100.00%    |
+
+### Overall Audit Performance
+
+- **Overall compliance:** 78.24%
+- **Compliant observations:** 302
+- **Non-compliant observations:** 84
+- **Total applicable observations:** 386
+- **Patient records audited:** 30
+
+## Key Improvement Opportunities
+
+The audit highlighted three priority areas for further investigation:
+
+1. **Documentation Completeness:** Investigate missing clinical and administrative documentation and strengthen documentation monitoring.
+2. **Patient Education:** Improve consistency in recording patient education provided during OPD consultations.
+3. **Follow-up Instructions:** Strengthen follow-up documentation and introduce consistent monitoring practices.
+
+## Tools & Skills Applied
+
+- Microsoft Excel
+- Data Cleaning and Validation
+- Internal Quality Auditing
+- Healthcare KPI Analysis
+- Compliance Monitoring
+- Audit Findings Documentation
+- Root Cause Analysis (RCA) – investigation framework
+- Corrective and Preventive Actions (CAPA)
+- Quality Improvement and Effectiveness Monitoring
+
+## Project Deliverables
+
+1. **OPD Audit Checklist** – Patient-level audit observations.
+2. **Audit Summary** – Compliance calculations and performance results.
+3. **Audit Findings & CAPA Tracker** – Identified gaps, proposed actions, responsibility and follow-up.
+
+## Conclusion
+
+This project demonstrates the application of healthcare quality auditing and Excel-based data analysis to evaluate OPD process compliance. The findings highlight opportunities to improve clinical documentation, patient education and follow-up practices.
+
+By connecting audit results with root cause investigation, corrective actions and effectiveness monitoring, the project illustrates how structured data analysis can support continuous quality improvement and patient safety in hospital operations.
+
+## Data Disclaimer
+
+All patient IDs and audit observations used in this project are fictional and created exclusively for educational and portfolio purposes. No real patient information or confidential hospital records are included.
+
+**Note:** This is an independently developed training project. It does not represent an actual hospital audit, verified clinical findings or an officially approved hospital quality improvement initiative.
