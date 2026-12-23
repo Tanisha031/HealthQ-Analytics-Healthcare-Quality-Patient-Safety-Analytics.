@@ -1,0 +1,98 @@
+
+# Hospital IT Downtime Monitoring Dashboard
+
+## Project Overview
+
+This project focuses on monitoring and analyzing IT system downtime in a hospital environment using Microsoft Excel. The dashboard provides insights into IT service interruptions, downtime duration, system performance, incident causes, and resolution efficiency.
+
+Using a dataset of 200 synthetic hospital IT incidents, the project transforms raw incident records into meaningful KPIs, interactive PivotTables, PivotCharts, slicers, and a management dashboard.
+
+The objective is to help hospital IT and operations teams monitor system availability, identify recurring downtime causes, track incidents, and support data-driven operational improvements.
+
+## Business Objectives
+
+- Monitor total, planned, and unplanned IT downtime.
+- Identify hospital IT systems experiencing frequent interruptions.
+- Analyze major causes of downtime.
+- Track incident resolution performance using MTTR.
+- Monitor resolved, open, and in-progress incidents.
+- Identify monthly downtime trends.
+- Support IT service monitoring and operational decision-making.
+
+## Tools & Technologies
+
+- Microsoft Excel
+- PivotTables
+- PivotCharts
+- Excel Formulas
+- Slicers & Timeline
+- Data Cleaning & Analysis
+- Dashboard Design
+
+## Dataset Overview
+
+The dataset contains 200 synthetic hospital IT downtime incident records.
+
+It includes the following fields:
+
+- Incident ID
+- Date
+- Start Time
+- End Time
+- System (EHR, HMIS, PACS, LIS, RIS)
+- Type (Planned / Unplanned)
+- Duration (min)
+- Cause (Network, Software, Power, Hardware)
+- Impact (High, Medium, Low)
+- Impact Description
+- Reported By
+- Resolved By
+- Status (Resolved, In Progress, Open)
+- MTTR (min)
+
+## Key Performance Indicators (KPIs)
+
+1. Total Downtime (Hours)
+2. Unplanned Downtime (Hours)
+3. Planned Downtime (Hours)
+4. Systems Affected
+5. Mean Time to Resolve (MTTR)
+6. Total Incidents
+
+## Dashboard Visualizations
+
+- Downtime by System – Column Chart
+- Downtime by Cause – Doughnut Chart
+- Planned vs. Unplanned Downtime – Chart
+- Monthly Downtime Trend – Line Chart
+- Incident Status Distribution – Bar Chart
+
+## Interactive Features
+
+The dashboard includes interactive slicers and a date timeline to filter and analyze incidents by:
+
+- System
+- Downtime Type
+- Cause
+- Impact Level
+- Incident Status
+- Date / Month
+
+## Key Business Insights
+
+The dashboard is designed to help identify:
+
+- Which IT systems experience the highest downtime.
+- Whether planned or unplanned interruptions contribute more to downtime.
+- Which technical causes contribute most to system interruptions.
+- How downtime changes over time.
+- How efficiently IT incidents are resolved.
+- How many incidents remain unresolved.
+
+## Project Outcome
+
+Developed an interactive hospital IT downtime monitoring dashboard that converts raw incident data into actionable operational insights. The project demonstrates practical skills in Excel-based data analysis, KPI tracking, incident monitoring, and dashboard development.
+
+## Important Note
+
+All 200 incident records are fictional and synthetically generated for educational and portfolio demonstration purposes. They do not represent actual hospital operational or patient data.
